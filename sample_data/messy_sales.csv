@@ -1,0 +1,17 @@
+Order Date,Product,Category,Quantity,Unit Price,Customer,Region
+2026-11-01,Wireless Mouse,Electronics,3,24.99,Acme LLC,South
+11/01/2026,USB-C Cable,Electronics,10,9.50,Acme LLC,South
+Nov 2 2026,Notebook,Office,25,4.25,Bright Studio,East
+2026-11-02,Wireless Mouse,Electronics,2,24.99,Bright Studio,East
+2026-11-03,Desk Lamp,Office,4,39.00,,West
+2026-11-03,USB-C Cable,Electronics,5,N/A,Harbor Co,West
+2026-11-04,Standing Desk,Furniture,1,499.00,Harbor Co,West
+2026-11-04,Notebook,Office,25,4.25,Bright Studio,East
+2026-11-05,Wireless Mouse,Electronics,6,24.99,Acme LLC,South
+2026-11-05,Desk Lamp,Office,2,39.00,Acme LLC,South
+2026-11-06,Office Chair,Furniture,2,189.99,Bright Studio,East
+2026-11-06,USB-C Cable,Electronics,20,9.50,Harbor Co,West
+2026-11-07,Notebook,Office,10,4.25,,North
+2026-11-07,Wireless Mouse,Electronics,1,24.99,Harbor Co,West
+2026-11-08,Standing Desk,Furniture,1,499.00,Acme LLC,South
+2026-11-08,Office Chair,Furniture,1,189.99,Harbor Co,West
